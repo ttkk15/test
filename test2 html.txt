@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>保健 前期 小テスト</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        .quiz-container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #2a72b8;
+            border-bottom: 3px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+        h2 {
+            color: #4a90e2;
+            font-size: 1.3em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        .section-title {
+            font-weight: bold;
+            margin-top: 25px;
+            padding: 5px 0;
+            border-bottom: 1px dashed #ccc;
+        }
+        .question-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        .question-text {
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #555;
+        }
+        .options-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .options-list li {
+            margin: 5px 0;
+        }
+        .option-label {
+            display: block;
+            padding: 8px 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s, border-color 0.2s;
+        }
+        .option-label:hover {
+            background-color: #e6f0ff;
+            border-color: #a3c9f5;
+        }
+        input[type="radio"] {
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+        #score-button {
+            display: block;
+            width: 180px;
+            padding: 12px;
+            margin: 30px 0;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+        #score-button:hover {
+            background-color: #45a049;
+        }
+        #score-button:active {
+            transform: scale(0.98);
+        }
+        #result {
+            margin-top: 30px;
+            padding: 20px;
+            border: 2px solid #2a72b8;
+            border-radius: 10px;
+            background-color: #e6f7ff;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>保健 前期 小テスト (全26問・1問3点)</h1>
+    <p>以下の問題の（　）にあてはまる最も適切な語句を選択してください。</p>
+
+    <h2>問題 1：健康の概念</h2>
+    <p class="section-title">次の文の（　）にあてはまる語句を選択しなさい。</p>
+    
+    <div class="question-item" data-question-id="q1_1">
+        <p class="question-text">Q1. （　①　）憲章は，1946年に「健康とは...」と定義しました。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q1_1" value="A">国際連合（UN）</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_1" value="B">世界保健機関（WHO）</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_1" value="C">厚生労働省</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_1" value="D">ユニセフ</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q1_2">
+        <p class="question-text">Q2. 健康とは，身体的，（　②　），（　③　）に完全に良好な状態であり...。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q1_2" value="A">経済的</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_2" value="B">精神的</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_2" value="C">文化的</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_2" value="D">環境的</label></li>
+        </ul>
+    </div>
+
+    <div class="question-item" data-question-id="q1_3">
+        <p class="question-text">Q3. 健康を「病気ではない状態」という（　④　）なとらえ方ではなく，（　⑤　）にとらえています。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q1_3" value="A">① 静的，② 動的</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_3" value="B">① 発展的，② 伝統的</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_3" value="C">① 消極的，② 積極的</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_3" value="D">① 表面的，② 本質的</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q1_4">
+        <p class="question-text">Q4. 人生の（　⑥　）をもち，いきいきとした生活を送っていれば十分健康だと考える人もいます。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q1_4" value="A">基準</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_4" value="B">目標</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_4" value="C">義務</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_4" value="D">希望</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q1_5">
+        <p class="question-text">Q5. １人ひとりが自分なりの（⑥）をもち，いきいきとした生活を送ることができる状態，すなわち（　⑩　）を重視した健康観が生まれています。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q1_5" value="A">生活環境</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_5" value="B">精神衛生</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_5" value="C">生活の質（QOL）</label></li>
+            <li><label class="option-label"><input type="radio" name="q1_5" value="D">健康寿命</label></li>
+        </ul>
+    </div>
+    
+    <h2>問題 2：平均寿命と健康水準の向上</h2>
+    <p class="section-title">次の文の（　）にあてはまる語句を選択しなさい。</p>
+
+    <div class="question-item" data-question-id="q2_1">
+        <p class="question-text">Q6. 2022年の平均寿命は，男性（　①　）年，女性（　②　）年と世界最高水準です。（概数で最も近いもの）</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q2_1" value="A">① 78年，② 84年</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_1" value="B">① 80年，② 86年</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_1" value="C">① 81年，② 87年</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_1" value="D">① 82年，② 88年</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q2_2">
+        <p class="question-text">Q7. 平均寿命の伸びは，かつては（　③　）死亡率，近年では（　④　）の死亡率が改善されたためです。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q2_2" value="A">① 若年者, ② 成人</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_2" value="B">① 妊産婦, ② 中年</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_2" value="C">① 乳児, ② 高齢者</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_2" value="D">① 児童, ② 青少年</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q2_3">
+        <p class="question-text">Q8. 健康水準の向上は，（　⑤　）の発展により，人々の（　⑦　）状態や（　⑧　）状態が改善されたことによります。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q2_3" value="A">① 睡眠, ② 運動</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_3" value="B">① 栄養, ② 衛生</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_3" value="C">① 経済, ② 居住</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_3" value="D">① 教育, ② 医療</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q2_4">
+        <p class="question-text">Q9. 上記の改善により，（　⑨　）による死亡率が大幅に低下しました。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q2_4" value="A">生活習慣病</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_4" value="B">感染症</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_4" value="C">がん</label></li>
+            <li><label class="option-label"><input type="radio" name="q2_4" value="D">心臓病</label></li>
+        </ul>
+    </div>
+    
+    <h2>問題 3：現代の健康問題</h2>
+    <p class="section-title">次の文の（　）にあてはまる語句を選択しなさい。</p>
+
+    <div class="question-item" data-question-id="q3_1">
+        <p class="question-text">Q10. 近年は，（　②　），心臓病，脳卒中が日本人の死因の多くを占めています。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q3_1" value="A">COPD</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_1" value="B">インフルエンザ</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_1" value="C">がん</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_1" value="D">アレルギー</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q3_2">
+        <p class="question-text">Q11. これらの病気の発病には，運動不足や栄養の（　④　），喫煙などの生活習慣が大きくかかわっています。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q3_2" value="A">不足</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_2" value="B">過剰</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_2" value="C">偏り</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_2" value="D">不均衡</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q3_3">
+        <p class="question-text">Q12. 心臓病や脳卒中などは，生活習慣と関連が深いため（　⑦　）と呼ばれています。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q3_3" value="A">成人病</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_3" value="B">慢性疾患</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_3" value="C">生活習慣病</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_3" value="D">遺伝病</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q3_4">
+        <p class="question-text">Q13. 新たな健康問題として，（　⑧　）が増大し，（　⑨　）の健康問題や精神疾患が増えてきました。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q3_4" value="A">① 疲労, ② 体</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_4" value="B">① ストレス, ② 心</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_4" value="C">① 競争, ② 精神</label></li>
+            <li><label class="option-label"><input type="radio" name="q3_4" value="D">① 格差, ② 社会</label></li>
+        </ul>
+    </div>
+
+    <h2>問題 4：がんの予防</h2>
+    <p class="section-title">次の文の（　）にあてはまる語句を選択しなさい。</p>
+
+    <div class="question-item" data-question-id="q4_1">
+        <p class="question-text">Q14. （　①　），節酒，（　②　），適度な運動，適切な体重管理の５つが，がんになるリスクを軽減する生活習慣です。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q4_1" value="A">① 禁煙, ② 減塩</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_1" value="B">① 節食, ② 運動</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_1" value="C">① 禁酒, ② 減糖</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_1" value="D">① 休養, ② 栄養</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q4_2">
+        <p class="question-text">Q15. 上記の健康的な（　④　）によって，がんになるリスクを軽減できます。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q4_2" value="A">医療サービス</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_2" value="B">経済状況</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_2" value="C">人間関係</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_2" value="D">生活習慣</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q4_3">
+        <p class="question-text">Q16. がんの早期発見には定期的に（　⑩　）を受けることが重要です。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q4_3" value="A">健康診断</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_3" value="B">がん検診</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_3" value="C">人間ドック</label></li>
+            <li><label class="option-label"><input type="radio" name="q4_3" value="D">予防接種</label></li>
+        </ul>
+    </div>
+
+    <h2>問題 5：がんの治療と患者の権利</h2>
+    <p class="section-title">次の文の（　）にあてはまる語句を選択しなさい。</p>
+
+    <div class="question-item" data-question-id="q5_1">
+        <p class="question-text">Q17. がんのおもな治療法には，（　①　）療法，（　②　）療法（抗がん剤など），（　③　）療法の3つがあります。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q5_1" value="A">① 免疫, ② 栄養, ③ 漢方</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_1" value="B">① 手術, ② 化学, ③ 放射線</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_1" value="C">① 薬物, ② 運動, ③ 心理</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_1" value="D">① 温熱, ② 遺伝子, ③ 光線</label></li>
+        </ul>
+    </div>
+
+    <div class="question-item" data-question-id="q5_2">
+        <p class="question-text">Q18. これらの治療法を組み合わせる（　⑤　）が推奨されています。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q5_2" value="A">最新治療</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_2" value="B">標準治療</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_2" value="C">統合医療</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_2" value="D">代替医療</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q5_3">
+        <p class="question-text">Q19. 患者が，医師から（　⑥　）を受け，自分の治療法を（　⑧　）することが重要です。（治療を選ぶ権利）</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q5_3" value="A">十分な説明</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_3" value="B">同意書</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_3" value="C">検査結果</label></li>
+            <li><label class="option-label"><input type="radio" name="q5_3" value="D">治療方針</label></li>
+        </ul>
+    </div>
+
+    <h2>問題 6：休養と疲労</h2>
+    <p class="section-title">次の文の（　）にあてはまる語句を選択しなさい。</p>
+
+    <div class="question-item" data-question-id="q6_1">
+        <p class="question-text">Q20. 体の一部分だけの疲労（【　③　】）や，（　④　）疲労が起こります。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q6_1" value="A">① 全身疲労, ② 身体的な</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_1" value="B">① 慢性疲労, ② 内臓的な</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_1" value="C">① 局所疲労, ② 精神的な</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_1" value="D">① 視覚疲労, ② 心理的な</label></li>
+        </ul>
+    </div>
+
+    <div class="question-item" data-question-id="q6_2">
+        <p class="question-text">Q21. たんに体を休めるだけでなく，（　⑧　）などで体を動かすことや（　⑨　）を楽しむことも効果的です。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q6_2" value="A">① 読書, ② 睡眠</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_2" value="B">① 音楽, ② 映画</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_2" value="C">① 食事, ② 旅行</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_2" value="D">① スポーツ, ② 趣味</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q6_3">
+        <p class="question-text">Q22. 上記のような活動は，（　⑩　）と呼ばれ，精神的な疲労の解消にもつながります。</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q6_3" value="A">受動的休養</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_3" value="B">静的休養</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_3" value="C">積極的休養</label></li>
+            <li><label class="option-label"><input type="radio" name="q6_3" value="D">動的休養</label></li>
+        </ul>
+    </div>
+
+    <h2>問題 7：代表的な生活習慣病</h2>
+    <p class="section-title">次の病名と症状の組合せとして正しいものを選択肢から選びなさい。</p>
+
+    <div class="question-item" data-question-id="q7_1">
+        <p class="question-text">Q23. 虚血性心疾患がその代表で，冠状動脈の硬化がもとになって起こる病気。これにあてはまるのは？</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q7_1" value="A">高血圧症</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_1" value="B">心臓病</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_1" value="C">脂質異常症</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_1" value="D">糖尿病</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q7_2">
+        <p class="question-text">Q24. 脳出血（血管が破れる）や脳梗塞（血管が詰まる）など。これにあてはまるのは？</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q7_2" value="A">動脈硬化</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_2" value="B">脳卒中</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_2" value="C">心筋梗塞</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_2" value="D">認知症</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q7_3">
+        <p class="question-text">Q25. LDL（悪玉）コレステロールが過剰，またはHDL（善玉）コレステロールが少ない状態。これにあてはまるのは？</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q7_3" value="A">糖尿病</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_3" value="B">高血圧症</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_3" value="C">脂質異常症</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_3" value="D">メタボリックシンドローム</label></li>
+        </ul>
+    </div>
+    
+    <div class="question-item" data-question-id="q7_4">
+        <p class="question-text">Q26. インスリンの作用不足により，血液中の糖の濃度が高い状態が続く病気。これにあてはまるのは？</p>
+        <ul class="options-list">
+            <li><label class="option-label"><input type="radio" name="q7_4" value="A">糖尿病</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_4" value="B">痛風</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_4" value="C">腎不全</label></li>
+            <li><label class="option-label"><input type="radio" name="q7_4" value="D">肝炎</label></li>
+        </ul>
+    </div>
+    
+    <button id="score-button" onclick="calculateScore()">採点する</button>
+
+    <div id="result">
+        点数: 未採点（1問3点・満点78点）
+    </div>
+
+</div>
+
+<script>
+    // 正解のリスト（前回のものを流用）
+    const correctAnswers = {
+        "q1_1": "B", "q1_2": "B", "q1_3": "C", "q1_4": "B", "q1_5": "C",
+        "q2_1": "C", "q2_2": "C", "q2_3": "B", "q2_4": "B",
+        "q3_1": "C", "q3_2": "B", "q3_3": "C", "q3_4": "B",
+        "q4_1": "A", "q4_2": "D", "q4_3": "B",
+        "q5_1": "B", "q5_2": "B", "q5_3": "A",
+        "q6_1": "C", "q6_2": "D", "q6_3": "C",
+        "q7_1": "B", "q7_2": "B", "q7_3": "C", "q7_4": "A"
+    };
+    
+    // 1問あたりの配点
+    const SCORE_PER_QUESTION = 3;
+    const totalQuestions = Object.keys(correctAnswers).length;
+    const maxScore = totalQuestions * SCORE_PER_QUESTION; // 26問 * 3点 = 78点
+
+    function calculateScore() {
+        let score = 0;
+        let answeredCount = 0;
+        let correctCount = 0;
+
+        // すべての質問をチェック
+        for (const qId in correctAnswers) {
+            const questionElement = document.querySelector(`.question-item[data-question-id="${qId}"]`);
+            const selectedOption = questionElement ? questionElement.querySelector(`input[name="${qId}"]:checked`) : null;
+            
+            // 回答されているかチェック
+            if (selectedOption) {
+                answeredCount++;
+                
+                // 正解かどうかチェック
+                if (selectedOption.value === correctAnswers[qId]) {
+                    score += SCORE_PER_QUESTION;
+                    correctCount++;
+                    // 正解の場合のフィードバック（オプション：背景色を緑に）
+                    selectedOption.parentNode.style.backgroundColor = '#ccffcc';
+                } else {
+                    // 不正解の場合のフィードバック（オプション：背景色を赤に）
+                    selectedOption.parentNode.style.backgroundColor = '#ffcccc';
+                }
+            } else {
+                 // 未回答の場合、前回のフィードバックをクリア（オプション）
+                 const options = questionElement.querySelectorAll('input[type="radio"]');
+                 options.forEach(option => {
+                     option.parentNode.style.backgroundColor = '#fafafa';
+                 });
+            }
+        }
+
+        const resultElement = document.getElementById('result');
+        
+        resultElement.innerHTML = `
+            🎉 **あなたの合計点: ${score}点** / ${maxScore}点<br>
+            （正解数: ${correctCount}問 / 回答数: ${answeredCount}問）
+        `;
+        
+        resultElement.style.borderColor = (score > maxScore * 0.7) ? '#4CAF50' : '#fa4d4d'; // 7割以上で緑、未満で赤
+        resultElement.style.backgroundColor = (score > maxScore * 0.7) ? '#e8f5e9' : '#fff0f0';
+    }
+</script>
+
+</body>
+</html>
